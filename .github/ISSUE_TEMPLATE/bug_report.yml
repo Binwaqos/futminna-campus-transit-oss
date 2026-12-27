@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a bug to help improve the campus shuttle tracker
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue on **futminna-campus-transit-oss**! Please fill out the details below.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      description: Which part of the project is affected?
+      options:
+        - Backend API
+        - Mobile Client
+        - Documentation
+        - Infrastructure / Docker
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Provide a clear, concise summary of the bug.
+      placeholder: e.g., Shuttle ETA freezes when the device loses 4G briefly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open the mobile client
+        2. Select a campus route
+        3. Observe the error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      placeholder: Describe what you expected to happen instead.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Device model, OS version, browser, or API version.
+      placeholder: e.g., Android 13, App v0.1.0
+    validations:
+      required: false
