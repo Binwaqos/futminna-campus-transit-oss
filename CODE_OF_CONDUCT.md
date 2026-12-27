@@ -27,7 +27,7 @@ Project maintainers are responsible for clarifying and enforcing our standards o
 This Code of Conduct applies within all project spaces (GitHub repository, issues, PRs, discussions) and when an individual officially represents the community in public spaces (such as campus meetups or online events).
 
 ## Enforcement
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers at `[your-email@example.com]`. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers at abdulganiysugt657@st.futminna.edu.ng . All complaints will be reviewed and investigated promptly and fairly.
 
 Maintainers will follow these Community Impact Guidelines when determining consequences:
 1. **Correction:** Private written warning explaining the nature of the violation.
